@@ -1,0 +1,11 @@
+# Compiled Java class files
+*.class
+/bin/
+
+# IDE-specific settings
+.project
+.classpath
+.settings/
+
+# Log files
+*.log
